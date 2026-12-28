@@ -144,8 +144,8 @@ Tech Stack: Arduino, HC-SR04, Embedded Systems.
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/Sunitha106
-- LinkedIn: YOUR_LINKEDIN_URL
-- Email: YOUR_EMAIL
+- LinkedIn: https://www.linkedin.com/in/sunitha-tanikella-070784303
+- Email: sunithatanikella0@gmail.com
 
 ---
 
