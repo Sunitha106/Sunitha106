@@ -1,102 +1,89 @@
-<!-- BANNER -->
+# Hi there, I'm Sunitha 👋
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:4B3F72,100:8E7CC3&height=220&section=header&text=Venkata%20Kameswari%20Sunitha&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ECE%20Student%20%7C%20Software%20%7C%20Embedded%20Systems&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=600&lines=ECE+Undergraduate;Python+%7C+C+Programming;Embedded+Systems+%26+IoT+Enthusiast;Always+Learning+and+Building" />
 
-# Hi there, I'm Sunitha! 👋
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=ECE+Undergraduate+%F0%9F%8E%93;Python+%7C+C+Programming+%F0%9F%92%BB;Embedded+Systems+%26+IoT+Enthusiast+%F0%9F%94%A7;Building+Projects+and+Learning+Every+Day+%F0%9F%9A%80" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-Sunitha106-181717?style=for-the-badge&logo=github)](https://github.com/Sunitha106)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:8E7CC3&height=3" width="100%"/>
 
 </div>
 
----
-
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech student in Electronics & Communication Engineering at Lendi Institute of Engineering & Technology.
+- 🎓 B.Tech in Electronics & Communication Engineering.
+- 🏫 Lendi Institute of Engineering & Technology (2023–2027).
 - 💻 Interested in Software Development and Embedded Systems.
 - 🔧 Exploring microcontrollers, sensors and IoT applications.
-- 🌱 Currently learning Python, C, DSA and SQL.
-- 🤖 Interested in Machine Learning applications.
-- 🎯 Aspiring Software & Embedded Systems Engineer.
+- 🌱 Improving my programming and problem-solving skills.
 - 📍 Andhra Pradesh, India.
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,mysql" />
-</p>
+- C
+- Python
+- Embedded C
+- SQL (Basics)
 
-### Embedded Systems & Electronics
+### Embedded Systems
 
-<p>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
-<img src="https://img.shields.io/badge/IoT-0078D4?style=for-the-badge"/>
-</p>
+- Arduino
+- ESP32
+- STM32
+- Sensor Interfacing
+- IoT Fundamentals
 
 ### Tools & Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
-</p>
-
+- Arduino IDE
 - STM32CubeIDE
 - Proteus
 - Wokwi
-- Arduino IDE
+- VS Code
 - Scikit-learn
-- Jupyter Notebook
 
-## 🚀 Featured Projects
+### Other Skills
 
-### 1. Student Performance Prediction
+- DBMS Fundamentals
+- Data Structures & Algorithms (Basics)
+- Machine Learning Fundamentals
 
-Machine learning model to predict student performance based on study hours and attendance percentage.
+## 🚀 Projects
 
-Tech Stack: Python, Machine Learning, Random Forest, Scikit-learn.
+### 1. ESP32 Distance Measurement System
 
-🔗 [View Repository](https://github.com/Sunitha106/Student-Performance-Prediction)
+- Developed a distance measurement system using an HC-SR04 ultrasonic sensor.
+- Displayed distance readings on a 16×2 I2C LCD.
 
-### 2. ESP32 Distance Measurement System
+Technologies: ESP32, HC-SR04, I2C LCD.
 
-- Distance measurement using an HC-SR04 ultrasonic sensor.
-- Displays readings on a 16×2 I2C LCD.
+### 2. STM32 Password-Based Door Lock
 
-Tech Stack: ESP32, Embedded C, Ultrasonic Sensor, LCD.
+- Developed a password-based access control system.
+- Integrated keypad, LCD, servo motor and buzzer.
 
-### 3. STM32 Password-Based Door Lock
+Technologies: STM32, Embedded C, Keypad, LCD, Servo Motor.
 
-- Password authentication using a keypad.
-- Servo motor for door locking and unlocking.
-- LCD and buzzer for user feedback.
+### 3. Student Performance Prediction
 
-Tech Stack: STM32, Embedded C, Keypad, LCD, Servo Motor.
+- Developed a machine learning project to predict student performance.
+- Used Random Forest.
+
+Technologies: Python, Scikit-learn, Machine Learning.
+
+Repository: [Student Performance Prediction](https://github.com/Sunitha106/Student-Performance-Prediction)
 
 ### 4. Automatic Lighting System
 
-- Detects surrounding light intensity using an LDR.
-- Controls lighting through a relay.
+- Used an LDR sensor to detect surrounding light intensity.
+- Controlled lighting using a relay.
 
-Tech Stack: Arduino, LDR, Relay, Embedded C.
-
-### 5. Hand Gesture Detection
-
-- Uses ultrasonic sensing for hand movement detection.
-- Explores sensor-based interaction.
-
-Tech Stack: Arduino, HC-SR04, Embedded Systems.
+Technologies: LDR, Relay, Arduino/ESP32.
 
 ## 💼 Internship Experience
 
-- VLSI Internship – ExcelR Edtech.
-- Embedded Systems Internship – EduSkills, Arduino to AI Embedded Intelligence.
+- VLSI Intern – ExcelR Edtech.
 
 ## 🏅 Certifications & Achievements
 
@@ -104,28 +91,19 @@ Tech Stack: Arduino, HC-SR04, Embedded Systems.
 - NPTEL Human-Computer Interaction – Elite, 91%.
 - NPTEL Digital VLSI Testing – Elite, 66%.
 - Cisco Python Essentials 1 & 2.
-- Cisco CCNA Introduction to Networks.
 - Cisco Data Analytics Essentials.
+- Cisco CCNA Introduction to Networks.
 - HackerRank Python (Basic).
-- TCS iON NQT – 84.11% overall score.
-
-## 🌱 Currently Learning
-
-- Advanced Python
-- Data Structures & Algorithms
-- C Programming
-- Embedded Systems
-- SQL & DBMS
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sunitha106&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
+<img src="https://github-readme-stats.vercel.app/api?username=Sunitha106&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunitha106&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunitha106&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
 
-<img src="https://streak-stats.demolab.com?user=Sunitha106&theme=tokyonight&hide_border=true&border_radius=12" width="70%" />
+<img src="https://streak-stats.demolab.com?user=Sunitha106&theme=tokyonight&hide_border=true&border_radius=12" />
 
 </div>
 
@@ -141,11 +119,27 @@ Tech Stack: Arduino, HC-SR04, Embedded Systems.
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunitha106&theme=tokyo-night&hide_border=true" width="100%"/>
 
+## 🌱 Currently Learning
+
+- Advanced Python
+- Data Structures & Algorithms
+- C Programming
+- Embedded Systems
+- SQL & DBMS
+
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/Sunitha106
-- LinkedIn: https://www.linkedin.com/in/sunitha-tanikella-070784303
-- Email: sunithatanikella0@gmail.com
+<p align="left">
+<a href="https://github.com/Sunitha106">
+<img src="https://img.shields.io/badge/GitHub-Sunitha106-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/sunitha-tanikella-070784303">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:sunithatanikella0@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+</p>
 
 ---
 
